@@ -1,14 +1,9 @@
 - members
-  * Dictionsry
-
+  * Dictionary
     * `database`
-
     * `blacklist`
-
   * Boolean
-
     * `active`
-
     * `debunker`
   * Integer
     * `activeTime`
