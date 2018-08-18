@@ -1,7 +1,7 @@
 - members
 
-* `database`
+  * `database`
 
-* `blacklist`
+  * `blacklist`
 
 - methods
