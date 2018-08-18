@@ -1,2 +1,7 @@
-- members 
+- members
+
+* `database`
+
+* `blacklist`
+
 - methods
