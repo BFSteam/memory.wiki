@@ -1,7 +1,16 @@
 - members
+  * Dictionsry
 
-  * `database`
+    * `database`
 
-  * `blacklist`
+    * `blacklist`
 
+  * Boolean
+
+    * `active`
+
+    * `debunker`
+  * Integer
+    * `activeTime`
+    * `inactiveTime`
 - methods
